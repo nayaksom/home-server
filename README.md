@@ -81,3 +81,5 @@ Claude and Gemini help me run it. They share one written rulebook:
 ## Next door
 
 The screens we run our home from have their own page: [Home dashboards](https://github.com/nayaksom/home-dashboards).
+
+The room downstairs has one too: [Home theatre](https://github.com/nayaksom/home-theatre).
