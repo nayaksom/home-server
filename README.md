@@ -77,3 +77,7 @@ Claude and Gemini help me run it. They share one written rulebook:
 **"Healthy" is not the same as working.** One app reported healthy after a rebuild and still couldn't do its job. Now the check is the job itself.
 
 **Read before updating.** An app once refused to come back because two settings had new names.
+
+## Next door
+
+The screens we run our home from have their own page: [Home dashboards](https://github.com/nayaksom/home-dashboards).
